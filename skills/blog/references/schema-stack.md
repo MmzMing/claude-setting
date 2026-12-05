@@ -414,6 +414,7 @@ or AI-citation bonus.
 - Use `#video-1`, `#video-2` for sequential @id fragments
 - Duration must be ISO 8601 format (PT prefix, M for minutes, S for seconds)
 - Extract metadata from embed noscript text or YouTube Data API
+- Do not hard-code a static view count: fill `userInteractionCount` only when it can stay synced with the live page, otherwise omit `interactionStatistic`
 
 ---
 

@@ -150,9 +150,11 @@ Add a VideoObject to the page `@graph` for each embedded video. Use the stable
 }
 ```
 
-Replace `{index}` with 1, 2, or 3 matching embed order. Replace
-`userInteractionCount` with the numeric view count when available. Include
-`duration` in ISO 8601 format (e.g., `PT12M30S` for 12 minutes 30 seconds).
+Replace `{index}` with 1, 2, or 3 matching embed order. Fill
+`userInteractionCount` only when the number can stay synced with the live
+page; a hard-coded view count goes stale, so omit `interactionStatistic`
+otherwise (see `schema-stack.md`). Include `duration` in ISO 8601 format
+(e.g., `PT12M30S` for 12 minutes 30 seconds).
 
 ---
 
@@ -175,7 +177,7 @@ rendering the embed. Every video embed must include a noscript fallback.
 
 | Scenario | Behavior |
 |----------|----------|
-| No GOOGLE_AI_API_KEY available | Use WebSearch `site:youtube.com [topic] [year]` to find videos |
+| No video search API available | Use WebSearch `site:youtube.com [topic] [year]` to find videos |
 | No suitable videos found | Skip silently, continue blog generation without video |
 | API rate limit exceeded | Use cached/previously found videos, or skip |
 | Video removed after embedding | Noscript text provides graceful fallback with title and link |

@@ -33,7 +33,7 @@ draft: [true或者false，除非确定是true，否则默认false]
 
 ## 逐节结构
 
-```markdown
+````markdown
 ---
 （统一元数据六字段）
 ---
@@ -102,7 +102,7 @@ draft: [true或者false，除非确定是true，否则默认false]
 
 - [资料 1：标题 + 链接 + 日期]
 - [资料 2]
-```
+````
 
 ---
 

@@ -102,7 +102,7 @@ The difference: the good version names a number, names a source, says what the s
 
 ## How this contract is applied
 
-brief / strategy / 舆情调研工作流：在综合开始时加载本参考，输出前跑完六项自检。委派调研子任务时，把六法则内联进任务说明。
+brief / outline / strategy 工作流：在综合开始时加载本参考，输出前跑完六项自检。委派调研子任务时，把六法则内联进任务说明。
 
 write / rewrite 工作流：把研究综合内容织入博客时，综合类小节受本契约约束。解释性而非综合性的小节有更多自由度（例如可以用 H2 标题，上游 last30days 的 LAW 4 在其特定输出形态中禁止）。
 

@@ -42,7 +42,7 @@ For branded or data-driven covers, generate an inline SVG chart cover:
 ### Option 3: AI-Generated Cover
 
 For custom, topic-specific covers when stock photos don't match:
-1. 使用当前环境可用的 AI 图像生成能力（如 visual-agent 技能）；付费生成须先获用户费用同意
+1. 使用当前环境可用的 AI 图像生成能力；付费生成须先获用户费用同意
 2. Uses 6-component Reasoning Brief for optimized prompts (Subject + Action + Context + Composition + Lighting + Style)
 3. Supports multiple aspect ratios (16:9 for hero, 1.91:1 for OG)
 4. 不在此硬编码模型 ID；记录工具实际报告的模型 ID
@@ -421,7 +421,7 @@ visibility, but treat that as directional and use videos only when relevant.
 
 See `video-embeds.md` for:
 - Embed patterns (srcdoc lazy loading for MDX, HTML, Markdown, Hugo)
-- Video quality criteria and scoring (min 50/100)
-- Placement strategy (2-3 per post, 500+ words apart)
+- Video quality criteria (relevance, accuracy, added value, accessibility, source transparency, user experience; no numeric score)
+- Placement strategy (as many as the reader task warrants; spacing follows content and usability, not a word quota)
 - VideoObject JSON-LD schema template
 - Noscript fallback for AI crawlers

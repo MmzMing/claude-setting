@@ -278,7 +278,7 @@ when shortening a technical explanation or interpreting a policy update.
 |-----------|--------|--------------|--------|
 | Statistic use | As evidence needs warrant | No density quota | Reader and source fidelity |
 | External citations | As verification needs warrant | No density quota | Source traceability |
-| Internal links | Where they help navigation | No density quota | Reader navigation |
+| Internal links | Where they help navigation | No density quota (scoring caliber 3-10, see `quality-scoring.md`) | Reader navigation |
 
 Experimental and vendor studies have tested statistics, citations, and fluency
 on defined query sets. Treat them as research context, not expected uplift.
@@ -344,7 +344,7 @@ Study: Name the paper, institution, and year. Quote: Use quotation marks with sp
 
 ## Internal Linking
 
-- 5-10 internal links per 2,000-word post, descriptive anchor text
+- 3-10 contextual internal links, descriptive anchor text (scoring caliber in `quality-scoring.md`; length-scaled targets and the pillar-page exception in `internal-linking.md`; not a density quota)
 - Ensure bidirectional linking (pillar ↔ supporting pages)
 
 ---

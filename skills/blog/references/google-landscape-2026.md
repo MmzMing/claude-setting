@@ -1,7 +1,7 @@
 # Google Search Landscape 2026
 
-Verified against Google-owned sources on 2026-12-02. The machine-readable
-source of truth is `data/google-updates.json`. This reference contains only
+Verified against Google-owned sources on 2026-12-02. This file is the single
+source of truth (本技能不含脚本与 `data/` 台账文件，按文末 Refresh Procedure 人工刷新). This reference contains only
 Google-confirmed events, documented product behavior, and explicit operational
 inferences. It intentionally excludes unsourced market-share, CTR, recovery,
 winner, and penalty claims.

@@ -1,6 +1,6 @@
 # Research Quality: Rubric, Pre-Flight Traps, Clustering, Freshness
 
-claude-blog already enforces source-tier hygiene (Tier 1 to 3), source fidelity,
+This skill already enforces source-tier hygiene (Tier 1 to 3), source fidelity,
 and claim-appropriate provenance. This reference adds four research-discipline
 layers adapted from `last30days-skill` (Matt Van Horn, MIT,
 https://github.com/mvanhorn/last30days-skill):
@@ -10,7 +10,7 @@ https://github.com/mvanhorn/last30days-skill):
 3. **Cross-source clustering** rules to avoid synthesis echo from one upstream source
 4. A **freshness floor** for time-sensitive content (30 or 90 days)
 
-在调研、brief、strategy、舆情调研工作流中应用。
+在调研、brief、outline、strategy 工作流中应用。
 
 ---
 
