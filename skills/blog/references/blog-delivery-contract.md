@@ -54,7 +54,7 @@ draft: [true或者false，除非确定是true，否则默认false]
 | category | 是 | 分类导航、面包屑 |
 | draft | 是（默认 false） | 发布状态；true 时不得当作已发布内容交付 |
 
-可选字段（平台需要时追加，不得删减上表六字段）：`author`（署名与 JSON-LD author）、`canonical`（最终公开 URL，`<link rel="canonical">`、og:url）、`lastUpdated`（仅实质更新时设置，映射 dateModified；不得早于 published）、`slug`、`site_name`、`lang`（默认 zh）、`og_image`（社交预览图，1200x630）。
+可选字段（平台需要时追加，不得删减上表六字段）：`author`（署名与 JSON-LD author）、`canonical`（最终公开 URL，`<link rel="canonical">`、og:url）、`lastUpdated`（仅实质更新时设置，映射 dateModified；不得早于 published）、`slug`、`site_name`、`lang`（默认 zh）、`og_image`（社交预览图，1200x630）与 `og_image_alt`（其描述性 alt）。
 
 ## 第 1 关：能力确认
 
@@ -145,6 +145,7 @@ N/A 项：[项(分)…；类折算自 得分/适用分]（如有）
    - 第 3 关视觉失败：调内容或布局（缩 SVG 内区、换行长标签）。
    - 第 4 关分数 <90：先修最低分类。
    - 第 4 关 P0：针对该 P0 定点修复。
+   - 第 4 关低于基线分（改写稿）：先修最低分类，并核对是否误删了原稿的有效内容（`rewrite.md` 阶段 3a）。
    - 第 5 关死链：删除或替换坏 URL。
 3. **任何改动后重新评审**，再跑关卡。旧记分卡不沿用到改后的稿子。
 4. **通过**：交付，附一行摘要（"经 N 轮关卡运行后交付"）。

@@ -286,7 +286,7 @@ Trust is the foundation; the other three factors build on it.
 
 ## E-E-A-T Scoring Rubric
 
-These are internal scoring weights for the claude-blog quality rubric. Google
+These are internal scoring weights for this skill's quality rubric. Google
 does not publish numeric E-E-A-T weights.
 
 | Factor | Internal Weight | Key Signals |

@@ -1,6 +1,6 @@
 # Synthesis Contract: 6 LAWs for Research-Synthesis Output
 
-当调研、舆情、brief 或任何产出研究综合文字的工作流输出综合 prose（简报、"大家在说什么"摘要、竞争格局）时，适用这六条规则。它们大多是对本技能已隐含执行要求的成文化，另加几条填补真实缺口。
+当调研、brief、outline 或任何产出研究综合文字的工作流输出综合 prose（简报、"大家在说什么"摘要、竞争格局）时，适用这六条规则。它们大多是对本技能已隐含执行要求的成文化，另加几条填补真实缺口。
 
 Adapted from `last30days-skill` v3.2.1 (Matt Van Horn, MIT). The upstream has 8 LAWs; LAW 5 (engine-footer pass-through) and LAW 7 (--plan flag) are last30days-specific runtime concerns and are not ported.
 
@@ -41,7 +41,7 @@ Never cite a source with a title you did not see in the source itself. If the SE
 
 Use ` - ` (hyphen surrounded by spaces) or punctuation (period, comma, semicolon, colon, parentheses) instead of U+2014, U+2013, or ` -- `. This applies to synthesis body, headline separators, and bullet lead-ins.
 
-**Why this is a real rule**: em-dashes are the single most reliable AI-slop tell. claude-blog's project memory already enforces this; the LAW codifies it as a synthesis-output contract.
+**Why this is a real rule**: em-dashes are the single most reliable AI-slop tell. This skill's de-AI-flavor check (`ai-slop-detection.md`) already flags them; the LAW codifies it as a synthesis-output contract.
 
 **Exception**: quoted content where the source literally used an em-dash. Preserve the source's punctuation in quotes.
 
@@ -112,4 +112,4 @@ write / rewrite 工作流：把研究综合内容织入博客时，综合类小�
 
 ## Attribution
 
-The 6 LAWs above are adapted from `last30days-skill` v3.2.1's VOICE CONTRACT LAW section (Matt Van Horn, MIT, https://github.com/mvanhorn/last30days-skill). The upstream defines 8 LAWs total; LAWs 5 and 7 are runtime concerns specific to the last30days engine and are not ported. The 6 portable LAWs are re-grounded for claude-blog's general blog-research synthesis use case.
+The 6 LAWs above are adapted from `last30days-skill` v3.2.1's VOICE CONTRACT LAW section (Matt Van Horn, MIT, https://github.com/mvanhorn/last30days-skill). The upstream defines 8 LAWs total; LAWs 5 and 7 are runtime concerns specific to the last30days engine and are not ported. The 6 portable LAWs are re-grounded for this skill's general blog-research synthesis use case.

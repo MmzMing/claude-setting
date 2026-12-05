@@ -212,7 +212,7 @@ draft: [true或者false，除非确定是true，否则默认false]
 - [ ] 重要小节结论先行；段落节奏适配读者；无凑字数内容
 - [ ] 去 AI 味检查完成：破折号插入语、"不是X而是Y"≤1 处、痕迹词、相邻小节结构重复、冗余解释、导航废话、排比堆叠
 - [ ] 图片全部有描述性 alt；图表类型适配数据且 id 唯一
-- [ ] 内链 3-10 个、锚文本描述性、无重复 URL、无死胡同；外链 Tier 1-3
+- [ ] 内链 3-10 个（评分口径；支柱页上限等例外见 internal-linking.md 与 quality-scoring.md）、锚文本描述性、无重复 URL、无死胡同；外链 Tier 1-3
 - [ ] SEO 校验通过（seo-check.md）：标题、描述、canonical、OG、结构化数据与可见内容一致
 - [ ] 评分 ≥90 且零 P0（quality-scoring.md + editorial-heuristics.md）；rewrite 时新分不低于原分，且写回前已备份原稿
 - [ ] 交付自检五关全过；失败修复未超 3 轮；未过则报告诊断而非交付

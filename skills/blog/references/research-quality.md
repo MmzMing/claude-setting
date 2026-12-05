@@ -95,7 +95,7 @@ verify each material claim; no fixed citation form is required.
 
 ---
 
-## 3. Step 0.55: named-entity decomposition
+## 3. Named-entity decomposition
 
 For named-entity topics (proper nouns, products, people, projects), decompose the topic into discrete searchable entities BEFORE searching. Ambiguous compound topics produce vague queries; decomposition produces sharp ones.
 
@@ -197,4 +197,4 @@ If the floor is not satisfied, the research output is incomplete. The agent shou
 
 ## Attribution
 
-The 5-dimension quality rubric, the four keyword-trap classes (demographic shopping, numeric trap, overly-literal phrase, generic single-noun), the named-entity decomposition pattern (Step 0.55), the cross-source clustering procedure, and the freshness floor concept are adapted from `last30days-skill` v3.2.1 (Matt Van Horn, MIT, https://github.com/mvanhorn/last30days-skill). The original applies them to multi-platform discourse retrieval (Reddit / X / YouTube / TikTok / HN / Polymarket). This reference adapts the same mental models to general blog research, API-free, applied as prompt discipline by the research and discourse workflows.
+The 5-dimension quality rubric, the four keyword-trap classes (demographic shopping, numeric trap, overly-literal phrase, generic single-noun), the named-entity decomposition pattern, the cross-source clustering procedure, and the freshness floor concept are adapted from `last30days-skill` v3.2.1 (Matt Van Horn, MIT, https://github.com/mvanhorn/last30days-skill). The original applies them to multi-platform discourse retrieval (Reddit / X / YouTube / TikTok / HN / Polymarket). This reference adapts the same mental models to general blog research, API-free, applied as prompt discipline by the research, brief and outline workflows.

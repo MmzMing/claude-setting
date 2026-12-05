@@ -44,7 +44,8 @@ The number of internal links per post should scale with content length.
 
 ### Hard Rules
 
-- **Minimum**: 3 contextual internal links per post (no exceptions)
+- **Minimum**: 3 contextual internal links per post (no exceptions; a first post
+  with nothing to link yet is scored N/A per `quality-scoring.md`)
 - **Maximum**: 10 links per post for standard content, 12 for pillar pages
 - **No orphan posts**: Every published post must be linked from at least one
   other page on the site

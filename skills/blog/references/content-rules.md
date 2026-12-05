@@ -86,7 +86,7 @@ Format: 3-5 bullet points (not a prose paragraph):
 > - [Third actionable takeaway]
 ```
 
-For backward compatibility, blog-analyze accepts "TL;DR", "Key Takeaways",
+For backward compatibility, the analyze workflow accepts "TL;DR", "Key Takeaways",
 "Summary", and "Quick Answer".
 
 ## Heading Hierarchy
@@ -344,7 +344,7 @@ Study: Name the paper, institution, and year. Quote: Use quotation marks with sp
 
 ## Internal Linking
 
-- 3-10 contextual internal links, descriptive anchor text (scoring caliber in `quality-scoring.md`; length-scaled targets and the pillar-page exception in `internal-linking.md`; not a density quota)
+- 3-10 contextual internal links, descriptive anchor text (scoring caliber in `quality-scoring.md`, which also covers the N/A case of a first post with nothing to link; `internal-linking.md` has the length-scaled targets and the 12-link ceiling for pillar pages)
 - Ensure bidirectional linking (pillar ↔ supporting pages)
 
 ---

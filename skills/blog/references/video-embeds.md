@@ -52,7 +52,8 @@ universal quality threshold or citation-readiness score.
 ## Embed Code Patterns
 
 Before rendering any embed, validate `VIDEO_ID` against YouTube's ID pattern and
-escape title, channel, and description fields with `html.escape(value, quote=True)`.
+escape title, channel, and description fields for safe use in HTML attributes
+(`&`, `<`, `>`, `"` and `'`; by hand, or with `html.escape(value, quote=True)` in Python).
 Reject untrusted `javascript:`, `data:`, and `file:` URLs.
 
 ### MDX / Next.js (camelCase, srcDoc lazy loading)
@@ -169,7 +170,9 @@ provides a text fallback containing:
 - Description excerpt for topical context
 
 This ensures AI systems can discover and reference the video content even without
-rendering the embed. Every video embed must include a noscript fallback.
+rendering the embed. Every MDX/HTML embed must include a noscript fallback; the
+Standard Markdown pattern is already a plain link, and on Hugo verify that the
+shortcode output leaves a crawlable title and link.
 
 ---
 
@@ -179,7 +182,7 @@ rendering the embed. Every video embed must include a noscript fallback.
 |----------|----------|
 | No video search API available | Use WebSearch `site:youtube.com [topic] [year]` to find videos |
 | No suitable videos found | Skip silently, continue blog generation without video |
-| API rate limit exceeded | Use cached/previously found videos, or skip |
+| Search rate-limited | Slow down, or skip video for this post |
 | Video removed after embedding | Noscript text provides graceful fallback with title and link |
 | Embed blocked by privacy settings | srcdoc pattern shows thumbnail placeholder until clicked |
 | Reader has JavaScript disabled | Noscript block renders video title, channel, and description |
