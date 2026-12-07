@@ -88,7 +88,7 @@ draft: [true或者false，除非确定是true，否则默认false]
 - **根因与修复分开**：先讲为什么，再讲怎么修
 - **教训可迁移**：每条教训适用于读者自己的场景，不是本次流水账
 - **语气**：精确克制，遵守 `references/content-rules.md` 语言规范；数据有来源与采样时间
-- **去 AI 味**：成稿后按 `references/ai-slop-detection.md` 检查；排查叙事尤其警惕模板化结构重复与冗余解释
+- **去 AI 味**：成稿后按 `references/ai-slop-detection.md` 逐条对照 AI 腔清单再检查；排查叙事尤其警惕模板化结构重复与冗余解释
 
 ## 发布前检查清单
 

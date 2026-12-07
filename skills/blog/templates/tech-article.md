@@ -115,7 +115,7 @@ draft: [true或者false，除非确定是true，否则默认false]
 - **技术稿禁用反问句**：用陈述句
 - **图示**：架构/流程/时序/状态/数据流优先 Mermaid（代码块标 `mermaid`）；纯文本环境用 ASCII（标 `text`）；禁止截图代码或日志
 - **数字单位**：阿拉伯数字；ms/s/min 统一；百分比保留 1 位小数；标注来源与采样时间
-- **去 AI 味**：成稿后按 `references/ai-slop-detection.md` 过七大指纹与检查流程
+- **去 AI 味**：成稿后按 `references/ai-slop-detection.md` 逐条对照 AI 腔清单，再过七大指纹与检查流程
 
 ## 发布前检查清单
 

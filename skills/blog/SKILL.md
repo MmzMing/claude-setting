@@ -75,7 +75,7 @@ FLOW 证据模型的完整映射见 `references/flow-alignment.md`：关键论�
 2. **调研与证据**：来源分级 Tier 1-3；执行下方证据门；时效性话题先搜索核实。
 3. **大纲 → 起草**：按模板结构写作，使用中文标记（见模板系统）；结论先行。来自 brief/outline 的已确认简报或大纲（`references/brief-outline.md`）作为结构依据。
 4. **解析标记**：所有 `[配图]`、`[图表]`、`[内链]`、`[数据]` 标记替换为真实内容或删除，成稿不得残留任何标记。
-5. **去 AI 味**：按 `references/ai-slop-detection.md` 过两层检查与七大中文指纹；技术准确性、数据、引用出处一个都不能动。
+5. **去 AI 味**：按 `references/ai-slop-detection.md` 先逐条对照 AI 腔清单（14 项），再过两层检查与七大中文指纹；技术准确性、数据、引用出处一个都不能动。
 6. **交付自检**：按 `references/blog-delivery-contract.md` 过五关；评分 ≥90 且零 P0；任何修改后重新自检；最多 3 轮失败修复，仍不过则向用户报告诊断而非交付半成品。
 7. **交付**：统一元数据 + 正文；按需附 SEO 校验报告（`references/seo-check.md`）与 AI 引用审计（`references/geo-audit.md`）。
 
@@ -161,7 +161,7 @@ draft: [true或者false，除非确定是true，否则默认false]
 ## 去 AI 味与语言规范
 
 - **语言规范**（数据替代形容词、主动语态、短句、词汇替换表、数字与单位规范）：`references/content-rules.md`。
-- **去 AI 味**（两层检查 + 七大中文指纹 + 检查流程）：`references/ai-slop-detection.md`。用于改写 AI 初稿与自查稿件；不推断作者身份，不影响 100 分评分，不作为交付阻塞项。
+- **去 AI 味**（AI 腔清单 14 项逐条对照 + 两层检查 + 七大中文指纹 + 格式腔 + 检查流程）：`references/ai-slop-detection.md`。用于改写 AI 初稿与自查稿件；不推断作者身份，不影响 100 分评分，不作为交付阻塞项。
 - 中文稿件默认中文写作；英文触发词清单仅用于英文稿件。
 
 ## 数据安全（不可信数据契约）
@@ -178,7 +178,7 @@ draft: [true或者false，除非确定是true，否则默认false]
 | references/content-templates.md | 14 模板索引、选择指南、标记语法、元数据规范 |
 | references/quality-scoring.md | 100 分五类评分与阈值表（唯一来源） |
 | references/editorial-heuristics.md | 10 项编辑启发式，0-4 分 + P0-P3 严重度 |
-| references/ai-slop-detection.md | 去 AI 味两层检查与七大中文指纹 |
+| references/ai-slop-detection.md | 去 AI 味：AI 腔清单、两层检查与七大中文指纹 |
 | references/seo-check.md | 成稿后 SEO 校验清单与报告格式 |
 | references/geo-audit.md | AI 引用就绪审计流程与报告格式 |
 | references/blog-delivery-contract.md | 交付自检五关与修复循环 |
@@ -210,7 +210,7 @@ draft: [true或者false，除非确定是true，否则默认false]
 - [ ] 所有事实性数据有来源且可核实；无法核实的已删除或替换；无编造经历/测试/引言
 - [ ] 标题层级 H1→H2→H3 不跳级，全文仅一个 H1；标题与正文一致
 - [ ] 重要小节结论先行；段落节奏适配读者；无凑字数内容
-- [ ] 去 AI 味检查完成：破折号插入语、"不是X而是Y"≤1 处、痕迹词、相邻小节结构重复、冗余解释、导航废话、排比堆叠
+- [ ] 去 AI 味检查完成：AI 腔清单 14 项逐条对照（开场/结尾套话、客套话、对比/递进句式、硬凑三个、设问自答、宣传腔形容词、黑话、破折号、翻译腔、过度含糊、感叹号/emoji、过度格式化）；破折号全文≤2 处、"不是X而是Y"≤1 处；七大指纹与相邻小节结构、格式腔已查
 - [ ] 图片全部有描述性 alt；图表类型适配数据且 id 唯一
 - [ ] 内链 3-10 个（评分口径；支柱页上限等例外见 internal-linking.md 与 quality-scoring.md）、锚文本描述性、无重复 URL、无死胡同；外链 Tier 1-3
 - [ ] SEO 校验通过（seo-check.md）：标题、描述、canonical、OG、结构化数据与可见内容一致
