@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "name": "mobile-design-system-skill",
+  "name": "mobile-design-system",
   "version": "1.0.0",
   "description": "移动端 (iOS/Android) 设计系统、触控物理法则、底部半屏抽屉与高频踩坑避坑机器可读契约",
   "components": [
